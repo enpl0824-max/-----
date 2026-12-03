@@ -26,7 +26,7 @@ export const studentsData: Student[] = [
     name: "[Suyeon Lee]",
     degreeCategory: "phd",
     position: "Ph.D. Candidate (2025.03~)",
-    researchInterest: "Electrocatalysts for hydrogen evolution",
+    researchInterest: "Electrocatalysts for hydrogen/oxygen evolution",
     email: "sylee6276@cau.ac.kr",
     photo: "/-----/images/2.%20이수연%20박사%20프로필%20사진.jpg"
   },
