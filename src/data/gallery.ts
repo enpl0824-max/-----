@@ -22,12 +22,13 @@ export const galleryData: GalleryItem[] = [
   
   {
     id: "gal-1",
-    title: "Lab Dinner",
+    title: "Taewon's Master's Thesis Defense",
     category: "LAB LIFE",
     date: "2026.11.25",
     description: "Lab dinner after Taewon's Master's defense!",
     images: [
-      "/-----/images/261125Labdinner.jpg",
+      "/-----/images/261125TW.jpg",
+      "/-----/images/261125Labdinner.jpg"
     ]
   },
   
