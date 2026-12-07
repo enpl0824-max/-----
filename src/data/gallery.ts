@@ -8,12 +8,24 @@ export interface GalleryItem {
 }
 
 export const galleryData: GalleryItem[] = [
-   {
+  {
     id: "gal-1",
-    title: "Dinner",
+    title: "2026 ENPL Year-end party",
+    category: "LAB LIFE",
+    date: "2026.12.04",
+    description: "2026 ENPL Year-end party🥂✨",
+    images: [
+      "/-----/images/261204.jpg",
+      "/-----/images/261204_withEK.jpg"
+    ]
+  },
+  
+  {
+    id: "gal-1",
+    title: "Lab Dinner",
     category: "LAB LIFE",
     date: "2026.11.25",
-    description: "Lab dinner after Taewon's Master's defense",
+    description: "Lab dinner after Taewon's Master's defense!",
     images: [
       "/-----/images/261125Labdinner.jpg",
     ]
