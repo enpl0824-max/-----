@@ -34,7 +34,7 @@ export const galleryData: GalleryItem[] = [
   
   {
     id: "gal-2",
-    title: "Dinner",
+    title: "Lab Dinner",
     category: "LAB LIFE",
     date: "2026.10.26",
     description: "Lab dinner",
