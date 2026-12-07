@@ -19,6 +19,19 @@ export const galleryData: GalleryItem[] = [
       "/-----/images/261204_withEK.jpg"
     ]
   },
+
+  {
+    id: "gal-1",
+    title: "Preparing for Christmas together🎅",
+    category: "LAB LIFE",
+    date: "2026.12.02",
+    description: "랩꾸 together for christmas",
+    images: [
+      "/-----/images/261202_2.jpg",
+      "/-----/images/261202_4.jpg",
+      "/-----/images/261202_1.jpg"
+    ]
+  },
   
   {
     id: "gal-1",
