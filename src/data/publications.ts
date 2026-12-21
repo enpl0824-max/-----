@@ -36,7 +36,21 @@ export function splitAuthors(authors: string): { text: string; bold: boolean }[]
 }
 // Papers data sorted automatically by year descending in pages
 export const publicationsData: Publication[] = [
- {
+  {
+  id: "pub-184",
+  number: 185,
+  year: 2026,
+  title: "Nitrate-Regulated Electrodeposition of Biphasic CoFe LDH/Metallic Heterostructures for High-Current AEM Water Electrolysis",
+  authors: "Tae-Won Kim†, Kyeong-Rim Yeo†, Jong Hyun Jang, Sung Jong Yoo*, Soo-Kil Kim*",
+  journal: "Advanced Science",
+  volume: "",
+  pages: "e79200",
+  impactFactor: ,
+  doi: "10.1002/advs.79200",
+  link: "https://doi.org/10.1002/advs.79200",
+  selected: true
+},
+  {
   id: "pub-184",
   number: 185,
   year: 2026,
