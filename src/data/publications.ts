@@ -17,8 +17,10 @@ export const labMembers: string[] = [
   "Hoyoung Kim",
   "Soo-Kil Kim",
   "Taeyoung Kim",
+  "Suyeon Lee"
   "Kyeong-Rim Yeo",
   "Chan Hee Lee",
+  "Tae-Won Kim",
   "Joon-Young Park",
 
 ];
