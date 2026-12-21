@@ -45,9 +45,9 @@ export const publicationsData: Publication[] = [
   title: "Nitrate-Regulated Electrodeposition of Biphasic CoFe LDH/Metallic Heterostructures for High-Current AEM Water Electrolysis",
   authors: "Tae-Won Kim†, Kyeong-Rim Yeo†, Jong Hyun Jang, Sung Jong Yoo*, Soo-Kil Kim*",
   journal: "Advanced Science",
-  volume: "",
+  volume: "-",
   pages: "e79200",
-  impactFactor: ,
+  impactFactor: 14.1,
   doi: "10.1002/advs.79200",
   link: "https://doi.org/10.1002/advs.79200",
   selected: true
