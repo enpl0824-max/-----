@@ -8,6 +8,19 @@ export interface GalleryItem {
 }
 
 export const galleryData: GalleryItem[] = [
+{
+    id: "gal",
+    title: "MCARE 2026",
+    category: "CONFERENCE",
+    date: "2026.12.14-18",
+    description: "Attending MCARE 2026 conference: Dan-Bi & Seon-Yeong (poster)",
+    images: [
+      "/-----/images/MCAREdb.jpg",
+      "/-----/images/MCAREpsy.jpg"
+    ]
+  },
+
+  
   {
     id: "gal-1",
     title: "2026 ENPL Year-end party",
